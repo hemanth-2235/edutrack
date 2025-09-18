@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "landing-1",
+      "description": "A modern university campus building with students walking around.",
+      "imageUrl": "https://picsum.photos/seed/edutrack1/1920/1080",
+      "imageHint": "university campus"
+    },
+    {
+      "id": "qr-bg",
+      "description": "Abstract background for QR code.",
+      "imageUrl": "https://picsum.photos/seed/qrbg1/400/400",
+      "imageHint": "abstract pattern"
+    }
+  ]
 }
